@@ -39,6 +39,10 @@ dependencies:
   google_fonts: ^6.3.3
   logger: ^2.6.2
   iconify_flutter_plus: ^1.0.4
+  lucide_icons_flutter: ^3.1.9
+  network_info_plus: ^7.0.0
+  web_socket_channel: ^3.0.3
+  permission_handler: ^12.0.1
 
 dev_dependencies:
   flutter_test:

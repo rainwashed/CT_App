@@ -1,11 +1,18 @@
 import 'package:ct_app/ct_app/global.dart';
+import 'package:ct_app/ct_app/routes/WebSocketLogPage.route.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:google_fonts/google_fonts.dart' show GoogleFonts;
 import 'package:shadcn_ui/shadcn_ui.dart';
 
 final _router = GoRouter(
-  routes: [GoRoute(path: "/", builder: (context, state) => const HomePage())],
+  routes: [
+    GoRoute(path: "/", builder: (context, state) => const HomePage()),
+    GoRoute(
+      path: "/ws_log",
+      builder: (context, state) => const WebSocketLogRoute(),
+    ),
+  ],
 );
 
 void main() {
@@ -42,8 +49,9 @@ class HomePage extends StatelessWidget {
               child: Text("Button", style: ShadTheme.of(context).textTheme.p),
               onPressed: () {
                 l.d("btn pressed");
-              } 
-            )
+                context.push("/ws_log");  
+              },
+            ),
           ],
         ),
       ),
